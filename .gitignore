@@ -1,0 +1,9 @@
+build/
+*.xcframework
+*.xcframework.zip
+*.xcarchive
+.build/
+.swiftpm/
+xcuserdata/
+DerivedData/
+.DS_Store
